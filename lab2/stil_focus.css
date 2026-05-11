@@ -1,0 +1,83 @@
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+
+input:focus, 
+textarea:focus {
+    border-color: #1a237e;
+    box-shadow: 0 0 8px rgba(26, 35, 126, 0.2);
+    background-color: #f0f2ff;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical; 
+}
+
+button, .btn-submit {
+    background-color: #1a237e;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #303f9f;
+}
+
+
+.eroare-input {
+            border: 2px solid red !important;
+            outline: none; /* Elimină conturul albastru implicit al browserului */
+}
+
+
+/* Stiluri pentru liste expandabile */
+.sublista {
+    display: none; /* Ascundem sublistele implicit */
+    margin-top: 5px;
+}
+
+.expandable {
+    cursor: pointer;
+    list-style-type: none; /* Scoatem bullet-ul standard ca să folosim indicatorul nostru */
+    margin-bottom: 10px;
+    padding: 5px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.expandable:hover {
+    background-color: #f0f0f0;
+}
+
+.indicator {
+    display: inline-block;
+    transition: transform 0.3s;
+    margin-right: 5px;
+    color: #555;
+}
+
+/* Clasa pe care o vom adăuga din JS pentru a arăta lista */
+.is-expanded .sublista {
+    display: block;
+}
+
+.is-expanded .indicator {
+    transform: rotate(90deg); /* Rotim săgeata când e deschis */
+}

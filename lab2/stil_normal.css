@@ -1,0 +1,72 @@
+table {
+            border: 1px solid #000;
+            border-collapse: collapse;
+            width: 100%;
+        }
+        
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+        }
+
+        
+        .tabel-filme {
+           border: 1px solid #000; 
+           border-collapse: collapse;
+           width: 100%;
+        }
+        .tabel-filme th, .tabel-filme td {
+            border: 1px solid #000;
+        }
+        .tabel-filme tr:hover {
+            background-color: #D6EEEE;
+        }
+        .header-gri {
+            background-color: #cccccc;
+        }
+
+        .stars-container {
+            width: 200px;
+            background-color: rgb(14, 43, 205);
+            padding: 5px;
+        }
+        .stars-green {
+            background-color: rgb(24, 132, 0);
+        }
+
+        
+        .catalog-container {
+            width: 70%;
+            margin: 20px auto; 
+        }
+        .catalog-header {
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+        .gen-scifi { background-color: aliceblue; text-align: center; width: 20%; }
+        .gen-drama { background-color: lavender; text-align: center; }
+        .row-gri { background-color: lightgrey; }
+        .text-center { text-align: center; }
+
+                
+        @keyframes myAnimation {
+        0%   {background-color: red;}
+        15%   {background-color: orange;}
+        30%   {background-color: yellow;}
+        45% {background-color: green;}
+        60%  {background-color: blue;}
+        80%   {background-color: indigo;}
+        100%   {background-color: violet;}
+        }
+        div.curcubeu{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            animation: myAnimation 4s infinite alternate;
+        }
+
+        .eroare-input {
+            border: 2px solid red !important;
+            outline: none; /* Elimină conturul albastru implicit al browserului */
+        }

@@ -1,0 +1,176 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ro">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>IMBD - Varianta HTML 4.01</title>
+
+    <style type="text/css">
+        table {
+            border: 1px solid #000;
+            border-collapse: collapse;
+            width: 100%;
+        }
+        
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+        }
+
+        .tabel-filme {
+           border: 1px solid #000; 
+           border-collapse: collapse;
+           width: 100%;
+        }
+        .tabel-filme th, .tabel-filme td {
+            border: 1px solid #000;
+        }
+        .tabel-filme tr:hover {
+            background-color: #D6EEEE;
+        }
+        .header-gri {
+            background-color: #cccccc;
+        }
+
+        .stars-container {
+            width: 200px;
+            background-color: rgb(14, 43, 205);
+            padding: 5px;
+        }
+        .stars-green {
+            background-color: rgb(24, 132, 0);
+        }
+
+        .catalog-container {
+            width: 70%;
+            margin: 20px auto; 
+        }
+        .catalog-header {
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+        .gen-scifi { background-color: aliceblue; text-align: center; width: 20%; }
+        .gen-drama { background-color: lavender; text-align: center; }
+        .row-gri { background-color: lightgrey; }
+        .text-center { text-align: center; }
+    </style>
+</head>
+<body>
+
+    <h1>Filme</h1>
+    
+    <table class="tabel-filme" summary="Lista de filme si detalii">
+        <thead>
+            <tr class="header-gri">
+                <th>Poster</th>
+                <th>Titlu Film</th>
+                <th>Regizor</th>
+                <th>Staruri</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src="../images/inception.jpg" alt="Inception" width="50" height="75"></td>
+                <td><a href="html4/inception.html">Inception (2010)</a></td>
+                <td><a href="html4/christopher_nolan.html">Christopher Nolan</a></td>
+                <td>
+                    <div class="stars-container">
+                        <table style="border:0;" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td style="color: black; border:0;">Leonardo DiCaprio</td>
+                                <td style="color: azure; border:0;">Tom Hardy</td>
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="../images/Interstellar.jpg" alt="Interstellar" width="50" height="75"></td>
+                <td><a href="html4/interstellar.html">Interstellar (2014)</a></td>
+                <td><a href="html4/christopher_nolan.html">Christopher Nolan</a></td>
+                <td>
+                    <div class="stars-container stars-green">
+                        Matthew McConaughey
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="../images/Gladiator.jpg" alt="Gladiator" width="50" height="75"></td>
+                <td><a href="html4/gladiator.html">Gladiator</a></td>
+                <td><a href="html4/ridley_scott.html">Ridley Scott</a></td>
+                <td>
+                    <div class="stars-container">
+                        <table style="border:0;" border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                                <td style="color: black; border:0;">Russell Crowe</td>
+                                <td style="color: azure; border:0;">Joaquin Phoenix</td>
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h1 style="color: red">Am</h1>
+    <h2 style="color: orange;">incercat</h2>
+    <h3 style="color: yellow;">sa</h3>
+    <h4 style="color: green;">fac</h4>
+    <h5 style="color: blue;">un</h5>
+    <h6 style="color: indigo;">curcubeu</h6>
+    <h6 style="color: violet;">"((((((((((((()))))))))))))"</h6>
+
+    <table class="catalog-container" summary="Catalog filme pe genuri">
+        <tr class="catalog-header">
+            <th colspan="2">CATALOG FILME</th>
+        </tr>
+
+        <tr>
+            <td class="gen-scifi"><strong>Gen: Sci-Fi</strong></td>
+            <td>
+                <table border="1" cellspacing="0" cellpadding="8" width="100%">
+                    <tr class="row-gri">
+                        <th>Titlu Film</th>
+                        <th>Regizor</th>
+                        <th>An Lansare</th>
+                    </tr>
+                    <tr>
+                        <td>Interstellar</td>
+                        <td>Christopher Nolan</td>
+                        <td class="text-center">2014</td>
+                    </tr>
+                    <tr>
+                        <td>Dune: Part Two</td>
+                        <td>Denis Villeneuve</td>
+                        <td class="text-center">2024</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="gen-drama"><strong>Gen: Dramă</strong></td>
+            <td>
+                <table border="1" cellspacing="0" cellpadding="8" width="100%">
+                    <tr class="row-gri">
+                        <th>Titlu Film</th>
+                        <th>Regizor</th>
+                        <th>An Lansare</th>
+                    </tr>
+                    <tr>
+                        <td>The Shawshank Redemption</td>
+                        <td>Frank Darabont</td>
+                        <td class="text-center">1994</td>
+                    </tr>
+                    <tr>
+                        <td>Oppenheimer</td>
+                        <td>Christopher Nolan</td>
+                        <td class="text-center">2023</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

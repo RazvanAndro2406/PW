@@ -1,0 +1,108 @@
+:root {
+    --imdb-galben: #f3ce13;
+    --imdb-negru: #121212;
+    --border-radius: 8px;
+    --transition-speed: 0.3s;
+}
+
+body { font-family: Arial, sans-serif; margin: 0; display: flex; min-height: 100vh; }
+
+.header-site { 
+    width: 250px; 
+    background: var(--imdb-negru); 
+    color: white; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.logo { padding: 20px; color: var(--imdb-galben); font-size: 30px; font-weight: bold; }
+
+.main-nav ul { list-style: none; padding: 0; margin: 0; }
+
+.main-nav li a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-bottom: 1px solid #333;
+}
+
+.main-nav li a:hover { background: var(--imdb-galben); color: black; }
+
+.container { flex-grow: 1; padding: 30px; background: #fafafa; }
+.tabel-imdb { width: 100%; border-collapse: collapse; background: white; }
+.tabel-imdb th, .tabel-imdb td { border: 1px solid #eee; padding: 12px; }
+
+
+/* Stilizare Formular */
+.imdb-form {
+    display: flex; /* Flexbox pentru organizarea formularului */
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Stiluri Input și Textarea + Focus (Cerință Lab) */
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color var(--transition-speed);
+}
+
+input:focus, textarea:focus {
+    border-color: var(--imdb-galben);
+    outline: none;
+    box-shadow: 0 0 5px rgba(243, 206, 19, 0.5);
+}
+
+/* Buton stilizat */
+.btn-submit {
+    background-color: var(--imdb-galben);
+    color: black;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: var(--border-radius);
+    transition: transform 0.2s;
+}
+
+.btn-submit:hover {
+    transform: scale(1.02);
+    background-color: #e2bd10;
+}
+
+/* Tabel Complex (Cerință Lab) */
+.tabel-complex {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Spațiere între rânduri */
+}
+
+.tabel-complex th {
+    background: var(--imdb-negru);
+    color: white;
+    padding: 12px;
+}
+
+.tabel-complex td {
+    background: white;
+    padding: 12px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.status-ok { color: green; font-weight: bold; }
+.status-pending { color: orange; font-style: italic; }

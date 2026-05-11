@@ -1,0 +1,117 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ro">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Ridley Scott - HTML 4.01</title>
+</head>
+<body>
+    <div style="text-align: center;">
+        <a href="https://en.wikipedia.org/wiki/Ridley_Scott" target="_blank"><strong>Ridley Scott Wikipedia</strong></a>
+        <h1>Profil Regizor: <b>Ridley Scott</b></h1>
+        <img src="../../images/Ridley_Scott.jpg" alt="Portret Ridley Scott" width="250" height="300">
+    </div>
+
+    <p title="Maestru al vizualului"> 
+        Sir Ridley Scott este un regizor și producător de film britanic, faimos pentru stilul său vizual extrem de detaliat și atmosferic. 
+        <span>A definit genul science-fiction modern și a readus în prim-plan epopeea istorică.</span>
+    </p>
+
+    <br>
+
+    <h2>Filmografie</h2>
+    <ul>
+        <li>
+            Capodopere Science-Fiction
+            <ol type="I">
+                <li>
+                    <b>Alien</b> (1979) - 
+                    <span>Un amestec perfect de horror și SF care a introdus unul dintre cei mai iconici monștri din cinema.</span>
+                </li>
+                <li>
+                    <b>Blade Runner</b> (1982) - 
+                    <span>Un film neo-noir vizual revoluționar care explorează teme filosofice despre umanitate.</span>
+                </li>
+                <li>
+                    <b>The Martian</b> (2015) - 
+                    <span>Povestea optimistă a unui astronaut care trebuie să supraviețuiască singur pe Marte.</span>
+                </li>
+            </ol>
+        </li>
+        <li>Gladiator (2000)</li>
+        <li>Black Hawk Down (2001)</li>
+    </ul>
+
+    <hr>
+
+    <div>
+        <fieldset>
+            <legend>Abonează-te la noutăți despre Ridley Scott</legend>
+            
+            <form action="#" method="post">
+                <p>
+                    <label for="nume">Numele tău:</label><br>
+                    <input type="text" id="nume" name="nume" value="Popescu" maxlength="20">
+                </p>
+
+                <p>
+                    <label for="nr_filme">Câte filme regizate de Scott ai văzut?:</label><br>
+                    <input type="text" id="nr_filme" name="nr_filme" value="0" size="5">
+                </p>
+
+                <p>
+                    Data nașterii (ZZ/LL/AAAA): <input type="text" name="birthday" size="10"><br>
+                    Gender:<br>
+                    <input type="radio" name="gender" value="Male">Male<br>
+                    <input type="radio" name="gender" value="Female" checked>Female<br>
+                    <input type="radio" name="gender" value="Other">Other<br>
+                </p>
+                
+                <p>
+                    <label for="film-preferat">Filmul preferat:</label><br>
+                    <select id="film-preferat" name="film">
+                        <option value="gladiator">Gladiator</option>
+                        <option value="alien">Alien</option>
+                        <option value="blade-runner">Blade Runner</option>
+                        <option value="kingdom-of-heaven">Kingdom of Heaven</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="genuri">Ce gen de film îți place? (ține Ctrl apăsat pentru mai multe):</label><br>
+                    <select id="genuri" name="genuri[]" multiple size="5">
+                        <option value="sf">Sci-Fi</option>
+                        <option value="history">Istoric</option>
+                        <option value="horror">Horror</option>
+                        <option value="action">Acțiune</option>
+                        <option value="drama">Dramă</option>
+                    </select>
+                </p>
+
+                <p>În ce parte a zilei preferi să vezi filmele?</p>
+                <input type="checkbox" id="moment1" name="moment1" value="Dimineata">
+                <label for="moment1"> Dimineața</label><br>
+                <input type="checkbox" id="moment2" name="moment2" value="Pranz">
+                <label for="moment2"> La Prânz</label><br>
+                <input type="checkbox" id="moment3" name="moment3" value="Seara">
+                <label for="moment3"> Seara</label><br>
+                
+                <p>
+                    <label for="mesaj">De ce îți place stilul lui?</label><br>
+                    <textarea id="mesaj" name="mesaj" rows="4" cols="50"></textarea>
+                </p>
+
+                <input type="submit" value="Trimite opinia">
+            </form>
+        </fieldset>
+    </div>
+
+    <br>
+    <div style="text-align: left;">
+        <button type="button" disabled="disabled">Momentan nu face nimic</button>
+    </div>
+    
+    <div style="text-align: center;">
+        <p><a href="../index4.html">Înapoi la Catalogul de Filme</a></p>
+    </div>
+</body>
+</html>

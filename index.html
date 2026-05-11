@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <title>IMBD</title>
+    <link rel="stylesheet" href="../PW/lab2/stil_normal.css">
+    <link rel="stylesheet" href="../PW/lab2/stil_focus.css">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+    <ul>
+        <li><a href="../PW/lab1/index5.html">Acasă</a></li>
+    </ul>
+    </nav>
+    <div>
+        <fieldset>
+            <legend>Spune-ne cine ești pentru o mai bună experiență!</legend>
+            
+            <form action="#" method="post">
+                <p>
+                    <label for="email">Emailul tău:</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+                
+                <p>
+                    <label for="nume">Numele tău:</label><br>
+                    <input type="text" id="nume" name="nume" value="Popescu" maxlength="20">
+                </p>
+
+                <p>
+                    <label for="numarFilme">Câte filme ai văzut până în momentul de față?:</label><br>
+                    <input type="number" id="nr_filme" name="nr_filme">
+                </p>
+
+                <p>
+                    Birthday: <input type="date" name="birthday"><br>
+                    Gender:<br>
+                    <input type="radio" name="gender" value="Male">Male<br>
+                    <input type="radio" name="gender" value="Female" checked>Female<br>
+                    <input type="radio" name="gender" value="Other">Other<br>
+                </p>
+                
+                <p>
+                    <label for="film-preferat">Filmul preferat:</label><br>
+                    <textarea id="mesaj" name="mesaj" rows="4" cols="50" placeholder="Scrie aici..."></textarea>
+                </p>
+
+                <label for="genuri">Ce gen de film îți place? (ține Ctrl apăsat pentru mai multe):</label><br>
+                <select id="genuri" name="genuri[]" multiple size="5">
+                    <option value="sf">Sci-Fi</option>
+                    <option value="history">Istoric</option>
+                    <option value="horror">Horror</option>
+                    <option value="action">Acțiune</option>
+                    <option value="drama">Dramă</option>
+                </select>
+
+                <br>
+                <p>În ce parte a zilei preferi să vezi filmele?</p>
+                <input type="checkbox" id="moment1" name="moment1" value="Dimineata">
+                <label for="moment1"> Dimineața</label><br>
+                <input type="checkbox" id="moment2" name="moment2" value="Pranz">
+                <label for="moment2"> La Prânz</label><br>
+                <input type="checkbox" id="moment3" name="moment3" value="Seara">
+                <label for="moment3"> Seara</label><br>
+        
+                <input type="submit" value="Trimite opinia">
+            </form>
+        </fieldset>
+    </div>
+
+    <br>
+    <button disabled>Momentan nu face nimic</button>
+
+    <!--JavaScript
+    <script src="../../lab4_JavaScript/validare.js"></script>
+    -->
+    <!--JQuery-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="lab5_JQuery/validare.js"></script>
+</body>
+
+</html>
