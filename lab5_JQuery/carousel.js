@@ -3,8 +3,8 @@ $(document).ready(function() {
         { link: "html5/inception.html", text: "Descoperă Inception - Christopher Nolan", image: "../images/Inception.jpg" },
         { link: "html5/interstellar.html", text: "Călătorește în Interstellar", image: "../images/Interstellar.jpg" },
         { link: "html5/gladiator.html", text: "Gladiator - Un clasic Ridley Scott", image: "../images/Gladiator.jpg" },
-        { link: "html5/christopher_nolan.html", text: "Vezi profilul lui Christopher Nolan", image: "../images/Christopher_Nolan.jpg" },
-        { link: "html5/ridley_scott.html", text: "Vezi profilul lui Ridley Scott", image: "../images/Ridley_Scott.jpg" }
+        { link: "html5/christopher_nolan.php", text: "Vezi profilul lui Christopher Nolan", image: "../images/Christopher_Nolan.jpg" },
+        { link: "html5/ridley_scott.php", text: "Vezi profilul lui Ridley Scott", image: "../images/Ridley_Scott.jpg" }
     ];
 
     let currentIndex = 0;

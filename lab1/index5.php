@@ -67,7 +67,7 @@
             <tr>
                 <td><img src="../images/Inception.jpg" alt="Inception" width="50"></td>
                 <td><a href="html5/inception.html">Inception (2010)</a></td>
-                <td><a href="html5/christopher_nolan.html">Christopher Nolan</a></td>
+                <td><a href="html5/christopher_nolan.php">Christopher Nolan</a></td>
                 <td>
                     <div class="stars-container">
                         <table style="border:0;">
@@ -82,7 +82,7 @@
             <tr>
                 <td><img src="../images/Interstellar.jpg" alt="Interstellar" width="50"></td>
                 <td><a href="html5/interstellar.html">Interstellar (2014)</a></td>
-                <td><a href="html5/christopher_nolan.html">Christopher Nolan</a></td>
+                <td><a href="html5/christopher_nolan.php">Christopher Nolan</a></td>
                 <td>
                     <div class="stars-container stars-green">
                         Matthew McConaughey
@@ -92,7 +92,7 @@
             <tr>
                 <td><img src="../images/Gladiator.jpg" alt="Gladiator" width="50"></td>
                 <td><a href="html5/gladiator.html">Gladiator</a></td>
-                <td><a href="html5/ridley_scott.html">Ridley Scott</a></td>
+                <td><a href="html5/ridley_scott.php">Ridley Scott</a></td>
                 <td>
                     <div class="stars-container">
                         <table style="border:0;">

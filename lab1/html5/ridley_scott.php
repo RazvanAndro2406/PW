@@ -145,7 +145,7 @@
     <button disabled>Momentan nu face nimic</button>
     
     <div style="text-align: center;">
-        <p><a href="../index5.html">Înapoi la Catalogul de Filme</a></p>
+        <p><a href="../index5.php">Înapoi la Catalogul de Filme</a></p>
     </div>
 
     <!--still JavaScript
