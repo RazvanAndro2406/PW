@@ -1,4 +1,10 @@
 <?php
+
+// // Forțăm browserul să trimită cookie-ul în orice context cross-site (VULNERABILITATE CSRF)
+// ini_set('session.cookie_samesite', 'None');
+// ini_set('session.cookie_secure', '0'); // '0' pentru că testezi pe http://localhost local fără SSL
+
+
 session_start();
 require_once 'db.php'; // Conectarea la MySQL folosind mysqli
 
@@ -83,6 +89,47 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             }
             $stmt->close();
         }
+
+
+        //SQL Injection
+        // $username = trim($_POST['username']);
+        // $password = trim($_POST['password']);// pune  ------' OR '1'='1-------
+        // $remember_me = isset($_POST['remember_me']) ? true : false;
+        
+        // // --- 1. SCHIMBARE: Includem și verificarea parolei direct în interogarea SQL prin concatenare
+        // $sql = "SELECT u.username, u.parola, r.nume_rol 
+        //         FROM utilizatori u 
+        //         JOIN roluri r ON u.rol_id = r.id 
+        //         WHERE u.username = '$username' AND u.parola = '$password'";
+                
+        // $result = $conn->query($sql);
+        
+        // if ($result) {
+        //     if ($result->num_rows >= 1) {
+        //         $user = $result->fetch_assoc();
+                
+        //         // --- 2. SCHIMBARE: Eliminăm verificarea manuală din PHP! 
+        //         // Din moment ce rândul a fost returnat, înseamnă că interogarea a fost validă.
+        //         $_SESSION['loggedin'] = true;
+        //         $_SESSION['username'] = $user['username'];
+        //         $_SESSION['rol'] = $user['nume_rol'];
+                
+        //         if ($remember_me) {
+        //             setcookie("remember_user", $user['username'], time() + (86400 * 30), "/"); 
+        //         }
+        //         header("Location: index.php");
+        //         exit;
+        //     } else {
+        //         // Dacă baza de date nu întoarce nimic, înseamnă că user-ul sau parola sunt greșite
+        //         $mesaj_eroare = "Nume utilizator sau parolă incorectă!";
+        //     }
+        // } else {
+        //     //asa e corect
+        //     //$mesaj_eroare = "Eroare SQL: " . $conn->error;
+
+        //     //varianta pt demonstrare XSS
+        //     $mesaj_eroare = "Utilizatorul " . $_POST['username'] . " nu exista!";
+        // }
     }
 }
 
@@ -116,6 +163,14 @@ $_SESSION['captcha_rezultat'] = $numar1 + $numar2; // Salvăm răspunsul corect 
     <div class="login-box">
         <h2>IMDB Login</h2>
         
+        <!--2. Cross-Site Scripting (XSS)-->
+        <!--fara htmlspecialchars browser-ul va interpreta direct etichetele html-->
+        <!--pune asta la nume utilizator  <script>alert('Atac XSS Reusit!');</script>   --> 
+        <!-- <?php if (!empty($mesaj_eroare)): ?>
+            <div class="error"><?php echo $mesaj_eroare; ?></div>
+        <?php endif; ?> -->
+
+        <!--Corect-->
         <?php if (!empty($mesaj_eroare)): ?>
             <div class="error"><?php echo htmlspecialchars($mesaj_eroare); ?></div>
         <?php endif; ?>

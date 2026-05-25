@@ -39,6 +39,30 @@ try {
         }
     }
 
+    //A. LOGICA DE UPLOAD (VERSIUNE VULNERABILĂ) Unrestricted File Upload:
+    // if (isset($_FILES['poza']) && $_FILES['poza']['error'] === UPLOAD_ERR_OK) {
+    //     $upload_dir = 'uploads/'; //
+    //     if (!is_dir($upload_dir)) { mkdir($upload_dir, 0777, true); } //
+
+    //     // --- 1. SCHIMBARE CRUCIALĂ: Păstrăm numele original al fișierului trimis de utilizator
+    //     // Eliminăm complet array-ul de $extensii_permise și verificarea in_array()
+    //     $nume_original = $_FILES['poza']['name'];
+    //     $destinatie = $upload_dir . $nume_original;
+
+    //     // --- 2. SCHIMBARE: Mutăm fișierul direct, indiferent dacă este imagine sau script PHP
+    //     if (move_uploaded_file($_FILES['poza']['tmp_name'], $destinatie)) {
+    //         $poza_noua_cale = $destinatie;
+            
+    //         // Ștergem poza VECHE a acestui utilizator de pe server
+    //         $stmt_vechi = $pdo->prepare("SELECT poza_cale FROM profil_fan WHERE username_owner = ?"); //
+    //         $stmt_vechi->execute([$currentUser]); //
+    //         $vechi = $stmt_vechi->fetch(); //
+    //         if ($vechi && !empty($vechi['poza_cale']) && file_exists($vechi['poza_cale'])) { //
+    //             unlink($vechi['poza_cale']); //
+    //         }
+    //     }
+    // }
+
     $nume = $_POST['nume'] ?? '';
     $nr_filme = $_POST['nr_filme'] ?? 0;
     $film_pref = $_POST['film'] ?? '';

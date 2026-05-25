@@ -2,6 +2,14 @@
 session_start();
 if (!isset($_SESSION['loggedin'])) { exit; }
 
+//Asa e CORECT;daca vrei sa vezi vulnerabilitatea trebuie stearsa partea asta
+// 2. IMPLEMENTARE PATCH ANTI-CSRF
+// Verificăm dacă token-ul a fost trimis în URL și dacă coincide cu cel din sesiune
+if (!isset($_GET['token']) || !hash_equals($_SESSION['csrf_token'], $_GET['token'])) {
+    // Dacă atacatorul trimite o cerere de pe un site extern, el nu cunoaște token-ul, deci va fi blocat aici
+    die("Eroare de securitate: Cerere invalidă sau posibil atac CSRF detectat!");
+}
+
 $currentUser = $_SESSION['username'];
 
 try {

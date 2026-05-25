@@ -1,5 +1,11 @@
 <?php
 session_start();
+
+//am adaugat asta ca sa creez un Token anti-CSRF
+if (empty($_SESSION['csrf_token'])) {
+    $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+}
+
 if (!isset($_SESSION['loggedin'])) { header("Location: ../../login.php"); exit; }
 
 // 1. Luăm datele din sesiune pentru navigare (altfel dau eroare in HTML)
@@ -87,7 +93,17 @@ try {
                 <h3>Poza ta de profil</h3>
                 <?php if (!empty($db_poza) && file_exists($db_poza)): ?>
                     <img src="<?php echo $db_poza; ?>" width="120" height="120" class="profile-pic"><br>
-                    <a href="sterge_poza.php" style="color: red; font-size: 13px;">Șterge poza</a>
+
+
+                    <!--GRESIT-->
+                    <!-- <a href="sterge_poza.php" style="color: red; font-size: 13px;">Șterge poza</a> -->
+
+                    <!--CORECT-->
+                    <a href="sterge_poza.php?token=<?php echo $_SESSION['csrf_token']; ?>" class="btn-stergere">
+                        Șterge Poza de Profil
+                    </a>
+
+
                 <?php else: ?>
                     <div style="width: 120px; height: 120px; background: #ddd; margin: 0 auto; display: flex; align-items: center; justify-content: center; border-radius: 50%;">Fără poză</div>
                 <?php endif; ?>
